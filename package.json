@@ -1,0 +1,13 @@
+{
+  "name": "edufuture-lms-prototype",
+  "version": "1.0.0",
+  "description": "EduFuture Online Learning Management System Prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["lms", "edtech", "prototype", "elearning"],
+  "author": "EduFuture Team",
+  "license": "MIT"
+}

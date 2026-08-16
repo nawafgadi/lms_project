@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Dashboard - EduFuture</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#dae2fd",
+                        "secondary-fixed": "#eaddff",
+                        "surface-dim": "#d2d9f4",
+                        "secondary-fixed-dim": "#d2bbff",
+                        "on-primary-fixed-variant": "#2c2cc3",
+                        "surface-container": "#eaedff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#ffdbc8",
+                        "background": "#faf8ff",
+                        "primary-container": "#5b5fef",
+                        "on-secondary-fixed-variant": "#5a00c6",
+                        "secondary": "#712ae2",
+                        "inverse-primary": "#c0c1ff",
+                        "surface-tint": "#474adb",
+                        "on-tertiary-container": "#fff6f2",
+                        "tertiary": "#904400",
+                        "outline": "#767586",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#f9f6ff",
+                        "surface-container-high": "#e2e7ff",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "tertiary-fixed-dim": "#ffb689",
+                        "surface-container-highest": "#dae2fd",
+                        "inverse-on-surface": "#eef0ff",
+                        "on-secondary-fixed": "#25005a",
+                        "surface-bright": "#faf8ff",
+                        "surface": "#faf8ff",
+                        "on-surface-variant": "#464555",
+                        "on-tertiary-fixed": "#311300",
+                        "on-surface": "#131b2e",
+                        "tertiary-container": "#b55700",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#283044",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#fffbff",
+                        "on-tertiary-fixed-variant": "#733500",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c6c5d7",
+                        "primary-fixed": "#e1e0ff",
+                        "surface-container-low": "#f2f3ff",
+                        "primary": "#4143d5",
+                        "secondary-container": "#8a4cfc",
+                        "on-primary-fixed": "#05006c",
+                        "on-background": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max-width": "1280px",
+                        "base": "8px",
+                        "margin-desktop": "32px",
+                        "stack-sm": "12px",
+                        "stack-xs": "4px",
+                        "stack-lg": "48px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "title-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "display-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-sm": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ambient-shadow { box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05); }
+        .hover-shadow:hover { box-shadow: 0px 10px 30px rgba(15, 23, 42, 0.08); }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #F8FAFC; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex min-h-screen">
+<!-- Desktop SideNavBar -->
+<nav class="bg-surface dark:bg-surface-dim h-screen w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline hidden md:flex flex-col py-stack-md transition-all duration-200 ease-in-out z-50">
+<div class="px-margin-desktop mb-stack-lg">
+<h1 class="font-display-sm text-display-sm font-extrabold text-primary dark:text-primary-fixed-dim">EduFuture</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Premium Learner</p>
+</div>
+<div class="flex-1 overflow-y-auto w-full px-4 flex flex-col gap-2">
+<!-- Active Tab -->
+<a class="flex items-center gap-3 px-4 py-3 bg-surface-container-high rounded-xl text-primary font-bold border-r-4 border-primary dark:text-primary-fixed-dim dark:border-primary-fixed-dim w-full group" href="../../index.html#dashboard">
+<span class="material-symbols-outlined" data-icon="dashboard" data-weight="fill" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<!-- Inactive Tabs -->
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#course/course-math-11">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="font-label-md text-label-md">My Classes</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#explore">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label-md text-label-md">Explore</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#quiz/quiz-m2">
+<span class="material-symbols-outlined" data-icon="edit_square">edit_square</span>
+<span class="font-label-md text-label-md">Practice</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#quiz/quiz-m2">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-label-md text-label-md">Tryout</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#progress">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span class="font-label-md text-label-md">Progress</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#schedule">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-label-md text-label-md">Schedule</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#achievements">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+<span class="font-label-md text-label-md">Achievement</span>
+</a>
+</div>
+<div class="mt-auto px-4 flex flex-col gap-2 border-t border-outline-variant pt-4">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#dashboard">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out w-full group" href="../../index.html#dashboard">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="font-label-md text-label-md">Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-error hover:bg-error-container transition-all duration-200 ease-in-out w-full group mt-2" href="../../index.html#landing">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-label-md text-label-md">Logout</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md sticky top-0 z-40 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-base border-b border-outline-variant dark:border-outline">
+<!-- Search Bar -->
+<div class="relative flex-1 max-w-md hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-lowest border border-outline-variant rounded-full text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all font-body-md text-body-md" placeholder="Cari materi, kelas..." type="text"/>
+</div>
+<div class="flex items-center gap-4 ml-auto">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors focus-within:ring-2 focus-within:ring-primary/20 rounded-full relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors focus-within:ring-2 focus-within:ring-primary/20 rounded-full">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</button>
+<img alt="Student Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container ml-2" data-alt="A small circular profile picture of an Indonesian high school student smiling, brightly lit, isolated on a clean white background. High resolution, professional corporate tech style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmC3_rL0KjjBf8jkd5rf7XMxXOJlZP9DObbd8GD23vCv_1E8ddEeTilfzLuanqcaML003O-Kiogl_7ETwD-PKwv_-Kv1Qhsuyi2SbZe5hrk6t4gUwHD6uYmTGxnHWW0LT-deYYLWNck7m00-RzKTx1uUZjPVGtJavyLq5SClQwfxidcAMumDGOYj_EBj_Zxq-Dy9__fOEBI4q_7uIzvUyH4nzogHxZWhvdFRLpoaUVWEu-aYNsA0th"/>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="flex-1 p-margin-mobile md:p-margin-desktop grid grid-cols-1 xl:grid-cols-12 gap-gutter max-w-[1280px] mx-auto w-full">
+<!-- Left/Main Column -->
+<div class="xl:col-span-8 flex flex-col gap-stack-lg pb-24 md:pb-0">
+<!-- Greeting -->
+<section>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Halo, Nawaf! 👋</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">Siap belajar hari ini?</p>
+</section>
+<!-- Hero Learning Card -->
+<section class="bg-surface-container-lowest rounded-2xl border border-outline-variant ambient-shadow overflow-hidden relative group">
+<div class="h-2 w-full bg-primary-container absolute top-0 left-0"></div>
+<div class="p-stack-md flex flex-col md:flex-row gap-6 items-center">
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-primary-container text-on-primary-container px-2 py-1 rounded-md font-label-sm text-label-sm uppercase tracking-wider">Continue Learning</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-4">Matematika Kelas XI - Operasi Matriks</h3>
+<div class="mb-4">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Progress</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">72%</span>
+</div>
+<div class="h-2 bg-surface-container-high w-full rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 72%;"></div>
+</div>
+</div>
+<button onclick="window.location.href='../../index.html#learn/course-math-11/lesson-m2-2'" class="bg-primary-container text-on-primary w-full md:w-auto px-6 py-3 rounded-lg font-label-md text-label-md hover:bg-primary transition-colors hover-shadow flex items-center justify-center gap-2 cursor-pointer">
+                                Lanjutkan Belajar
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="w-full md:w-48 h-32 rounded-xl overflow-hidden hidden md:block">
+<img alt="Math Illustration" class="w-full h-full object-cover" data-alt="A clean, modern 3D illustration of abstract mathematical shapes, glowing matrices, and a floating calculator on a light background. Sophisticated corporate e-learning aesthetic with a blue and purple color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnRiQ1eW1KvaUBkauFOuXnOw48L5_fSMJtccHBNd9hQ-3jObyo7tQaPpk2ee5zzFRG1Kou0sTmlJXntrNJSnT_xMA23sQqqvcc25HWWV_h1kpWk3lGgxyjqkMViekF9YmDskij7wFYB8EfIyVtAGvQd8xcQq2CxunQyEbJLmc1fFQ-aHcfxUT7XQq_aw_e08nfAS58qsTsg8yo_SYZA9n_n3Ki7Dn-6nAPOC6GuNRRGbhQThZ_IZGQ"/>
+</div>
+</div>
+</section>
+<!-- Grid Section: Target & AI -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Target Belajar -->
+<section class="bg-surface-container-lowest rounded-2xl border border-outline-variant ambient-shadow p-stack-md">
+<h3 class="font-title-md text-title-md text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">target</span>
+                            Target Belajar Minggu Ini
+                        </h3>
+<div class="flex flex-col items-center justify-center mb-4">
+<!-- Circular Progress Placeholder -->
+<div class="w-32 h-32 rounded-full border-8 border-surface-container-high flex items-center justify-center relative">
+<!-- Fake SVG circle for visual -->
+<svg class="absolute inset-0 w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="46" stroke="transparent" stroke-width="8"></circle>
+<circle class="transition-all duration-1000 ease-out" cx="50" cy="50" fill="none" r="46" stroke="#4143d5" stroke-dasharray="289" stroke-dashoffset="57" stroke-width="8"></circle>
+</svg>
+<div class="text-center z-10">
+<span class="font-display-sm text-display-sm font-bold text-on-surface block leading-none">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">/ 15 Jam</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-body-md text-center text-on-surface-variant">Kamu hampir mencapai target! Semangat!</p>
+</section>
+<!-- AI Recommendation -->
+<section class="bg-gradient-to-br from-surface-container-high to-surface rounded-2xl border border-primary/20 ambient-shadow p-stack-md relative overflow-hidden">
+<!-- Decorative bg -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-secondary/10 rounded-full blur-2xl"></div>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+<span class="font-label-sm text-label-sm font-bold text-secondary uppercase tracking-wider">AI Study Recommendation</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-2">Sepertinya kamu perlu memperkuat materi Fisika...</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Hasil latihan terakhir menunjukkan kelemahan di bagian Kinematika.</p>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-label-md text-label-md hover:bg-secondary-container transition-colors w-full flex items-center justify-center gap-2 mt-auto">
+                            Mulai Belajar Fisika
+                            <span class="material-symbols-outlined text-[18px]">bolt</span>
+</button>
+</section>
+</div>
+<!-- Recommendations -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-title-md text-title-md text-on-surface">Rekomendasi Untukmu</h3>
+<a class="font-label-md text-label-md text-primary hover:underline" href="#">Lihat Semua</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Course 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant hover-shadow transition-shadow overflow-hidden group cursor-pointer flex flex-col">
+<div class="h-1 w-full bg-emerald-500"></div>
+<div class="h-24 w-full bg-surface-variant relative overflow-hidden">
+<img alt="Math Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A clean, abstract graphic representation of geometry and calculus in a modern vector style. Bright, soft light mode colors. Corporate education tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClTLMiAujNreoYCoOYX-lYaXJy-jN7ihgUwvXfm6oNf4kAIiGNKgxwffm74_kyOUV-83OqZqMK8-DdGl54bCvKTvzS6uW7RKaLjXTwlEDiNlKgeyDgCVS8vajKoVUPiJfVqKA7hadCyP9jrq6LexEOYitNM3abjBYe1GjFLxhl9qT5aw7aaj0CcVf08WAX_kso9JGEkMNCOLaqD9GKANgIQGABo3u1UB8YlKyxkkxaTOE9HxtjfJTs"/>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-emerald-600 mb-1">Matematika</span>
+<h4 class="font-label-md text-label-md text-on-surface font-bold line-clamp-2 mb-2">Trigonometri Lanjut</h4>
+<div class="mt-auto flex items-center text-on-surface-variant gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-label-sm text-label-sm">45 Min</span>
+</div>
+</div>
+</div>
+<!-- Course 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant hover-shadow transition-shadow overflow-hidden group cursor-pointer flex flex-col">
+<div class="h-1 w-full bg-secondary"></div>
+<div class="h-24 w-full bg-surface-variant relative overflow-hidden">
+<img alt="Physics Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A sleek, modern 3D illustration of an atom model and physics equations floating in a clean, brightly lit environment. High-end e-learning aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMBx22L-LoksIvqKsVyQGjOHP7Hyiq-9hza1zYhCM4WwPlgLGDsHKvVf3vXEEnWOzxSYiayHv-jmn7rc0zhLVQHHV52KCQIvTHAYoQvM1tsodmEz6gv9FDKUZDgNQ7qtngUUQ5_QC6LaPvDiBehk3fSIsG1H8-irjz8mMZk8igbEzvT8ttTDZl5ijddx_Qc9sYl9efYyIMtnZgdMLnO1DARZ5p6Vwp-QZhG0kPykcmlhhb82aF32mz"/>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-secondary mb-1">Fisika</span>
+<h4 class="font-label-md text-label-md text-on-surface font-bold line-clamp-2 mb-2">Dinamika Partikel</h4>
+<div class="mt-auto flex items-center text-on-surface-variant gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-label-sm text-label-sm">60 Min</span>
+</div>
+</div>
+</div>
+<!-- Course 3 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant hover-shadow transition-shadow overflow-hidden group cursor-pointer flex flex-col">
+<div class="h-1 w-full bg-amber-500"></div>
+<div class="h-24 w-full bg-surface-variant relative overflow-hidden">
+<img alt="Programming Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A modern illustration of glowing computer code snippets and connected nodes on a clean light background. Professional tech education style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACWdJhoJcNC52U6vr4ich7EEwP3lwvoChftNjQ6QzLn4z6esydsmNfwELuhcAxIRdRiSWEkuRhhfMSaU6pFCjIFwUkOMga_ydjmT0_KGOpTtCY6Zu6lsOyLB-sOMfqlYM4nsbJIHVWkM9_UF36TCwqOJp1BS7TmFBUrgj02GE_um-dNczp3lICsQAloHqFuGXQDiFbug7va7jdkndWQ-HN2B36kq5sTs3FiVcCZA33GyZdQFK50U6S"/>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-amber-600 mb-1">Programming</span>
+<h4 class="font-label-md text-label-md text-on-surface font-bold line-clamp-2 mb-2">Dasar Python 101</h4>
+<div class="mt-auto flex items-center text-on-surface-variant gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-label-sm text-label-sm">30 Min</span>
+</div>
+</div>
+</div>
+<!-- Course 4 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant hover-shadow transition-shadow overflow-hidden group cursor-pointer flex flex-col">
+<div class="h-1 w-full bg-rose-500"></div>
+<div class="h-24 w-full bg-surface-variant relative overflow-hidden">
+<img alt="English Cover" class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A clean, minimalist vector illustration of a stack of books and a speech bubble with the letter A. Bright, optimistic light mode design for language learning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBumbWddhr358GdHZKeyFedY9_9U43Ok-Xnft1z2jO59WoNJWqcPdPpk7e8UzjSD-i6HQNcgvmUWwG0kFLuuNEzU_EpyppGKjkinRILflwkRCkn-yYolo2xgSfMsbfl9DPt3Vs1Y2JDTDuDJqmqJJKOH2_Zq_sbh4yfY4PUk89d9RqIyQ78wWo-9zmj2VVlIyIiDgQM6kjeA0zU72G_6AJuZBenOXBmE0YUzlu2Dik7lbTCEmBmGL-u"/>
+</div>
+<div class="p-4 flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-rose-600 mb-1">Bahasa Inggris</span>
+<h4 class="font-label-md text-label-md text-on-surface font-bold line-clamp-2 mb-2">Grammar Masterclass</h4>
+<div class="mt-auto flex items-center text-on-surface-variant gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span class="font-label-sm text-label-sm">45 Min</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Sidebar -->
+<div class="xl:col-span-4 flex flex-col gap-stack-md hidden xl:flex">
+<!-- Gamification Card -->
+<div class="bg-surface-container-lowest rounded-2xl border border-outline-variant ambient-shadow p-6">
+<div class="text-center border-b border-outline-variant pb-6 mb-6">
+<div class="w-24 h-24 rounded-full bg-surface-container mx-auto mb-4 border-4 border-primary p-1 relative">
+<img alt="Student Profile Large" class="w-full h-full rounded-full object-cover" data-alt="A small circular profile picture of an Indonesian high school student smiling, brightly lit, isolated on a clean white background. High resolution, professional corporate tech style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJu28wCx77ShAdzalEesuOIcAVNmAgBrOmXpkbF9SRY1lNtcpJqihQzfFK4IFm-fIMgZpil_vT37OkF92vQVf-LS_cBU8B-0wyldTkfCNt7LdpqdppPTkHFVjd8yOo9vXiqiBz1WxIkzAo1meIur4YP225TZCcMD2AjiEZRE1OdyumOgeUm3Avf5P74ASkzztLXOjKYwUpsGsyS4ihueYxXvZ0iky8MLiI6_S8pPmjyAWQfBvUrPQF"/>
+<div class="absolute -bottom-2 -right-2 bg-secondary text-white font-label-sm text-label-sm font-bold px-2 py-1 rounded-full border-2 border-white">Lvl 12</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Nawaf</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">SMA Negeri 1 Jakarta</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<div class="text-center p-3 bg-surface rounded-xl border border-outline-variant">
+<span class="material-symbols-outlined text-orange-500 mb-1 block">local_fire_department</span>
+<span class="font-title-md text-title-md text-on-surface block font-bold">17</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Day Streak</span>
+</div>
+<div class="text-center p-3 bg-surface rounded-xl border border-outline-variant">
+<span class="material-symbols-outlined text-primary mb-1 block">star</span>
+<span class="font-title-md text-title-md text-on-surface block font-bold">2,450</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Total XP</span>
+</div>
+</div>
+<!-- Recent Achievement -->
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface mb-3 uppercase tracking-wider">Recent Achievement</h4>
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-xl border border-outline-variant">
+<div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-600">
+<span class="material-symbols-outlined">emoji_events</span>
+</div>
+<div>
+<h5 class="font-label-md text-label-md font-bold text-on-surface">Math Wizard</h5>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Selesaikan 10 kuis Matematika beruntun.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Mobile BottomNavBar -->
+<nav class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md docked full-width bottom-0 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-sm shadow-sm fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 md:hidden">
+<!-- Active -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Home</span>
+</a>
+<!-- Inactive -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Classes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="edit_square">edit_square</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Practice</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Progress</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

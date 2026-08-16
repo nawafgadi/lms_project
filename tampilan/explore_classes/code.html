@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduFuture - Explore Classes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#dae2fd",
+                      "secondary-fixed": "#eaddff",
+                      "surface-dim": "#d2d9f4",
+                      "secondary-fixed-dim": "#d2bbff",
+                      "on-primary-fixed-variant": "#2c2cc3",
+                      "surface-container": "#eaedff",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed": "#ffdbc8",
+                      "background": "#faf8ff",
+                      "primary-container": "#5b5fef",
+                      "on-secondary-fixed-variant": "#5a00c6",
+                      "secondary": "#712ae2",
+                      "inverse-primary": "#c0c1ff",
+                      "surface-tint": "#474adb",
+                      "on-tertiary-container": "#fff6f2",
+                      "tertiary": "#904400",
+                      "outline": "#767586",
+                      "on-primary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#f9f6ff",
+                      "surface-container-high": "#e2e7ff",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "tertiary-fixed-dim": "#ffb689",
+                      "surface-container-highest": "#dae2fd",
+                      "inverse-on-surface": "#eef0ff",
+                      "on-secondary-fixed": "#25005a",
+                      "surface-bright": "#faf8ff",
+                      "surface": "#faf8ff",
+                      "on-surface-variant": "#464555",
+                      "on-tertiary-fixed": "#311300",
+                      "on-surface": "#131b2e",
+                      "tertiary-container": "#b55700",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#283044",
+                      "surface-container-lowest": "#ffffff",
+                      "error": "#ba1a1a",
+                      "on-secondary-container": "#fffbff",
+                      "on-tertiary-fixed-variant": "#733500",
+                      "on-error": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#c6c5d7",
+                      "primary-fixed": "#e1e0ff",
+                      "surface-container-low": "#f2f3ff",
+                      "primary": "#4143d5",
+                      "secondary-container": "#8a4cfc",
+                      "on-primary-fixed": "#05006c",
+                      "on-background": "#131b2e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max-width": "1280px",
+                      "base": "8px",
+                      "margin-desktop": "32px",
+                      "stack-sm": "12px",
+                      "stack-xs": "4px",
+                      "stack-lg": "48px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "stack-md": "24px"
+              },
+              "fontFamily": {
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "title-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-sm": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "60px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "title-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "30px",
+                              {
+                                      "lineHeight": "38px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-sm": [
+                              "36px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col md:flex-row">
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex bg-surface dark:bg-surface-dim h-screen w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline flex-col py-stack-md z-50">
+<div class="px-6 mb-8 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-display-sm text-display-sm font-extrabold text-primary dark:text-primary-fixed-dim leading-none">EduFuture</span>
+</div>
+</div>
+<div class="flex flex-col flex-grow overflow-y-auto px-4 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#dashboard">
+<span class="material-symbols-outlined">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#course/course-math-11">
+<span class="material-symbols-outlined">school</span>
+                My Classes
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary font-bold border-r-4 border-primary dark:text-primary-fixed-dim dark:border-primary-fixed-dim transition-all duration-200 ease-in-out font-body-md text-body-md bg-surface-container-low" href="../../index.html#explore">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+                Explore
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#quiz/quiz-m2">
+<span class="material-symbols-outlined">edit_square</span>
+                Practice
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#quiz/quiz-m2">
+<span class="material-symbols-outlined">assignment</span>
+                Tryout
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#progress">
+<span class="material-symbols-outlined">trending_up</span>
+                Progress
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#schedule">
+<span class="material-symbols-outlined">calendar_today</span>
+                Schedule
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#achievements">
+<span class="material-symbols-outlined">military_tech</span>
+                Achievement
+            </a>
+<div class="mt-auto space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#dashboard">
+<span class="material-symbols-outlined">settings</span>
+                    Settings
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#dashboard">
+<span class="material-symbols-outlined">account_circle</span>
+                    Profile
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-primary dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-inverse-surface transition-all duration-200 ease-in-out font-body-md text-body-md" href="../../index.html#landing">
+<span class="material-symbols-outlined">logout</span>
+                    Logout
+                </a>
+</div>
+</div>
+<div class="px-6 mt-4 border-t border-outline-variant pt-4 flex items-center gap-3">
+<img alt="Student Avatar" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="A high-quality 3D render of a cheerful teenage student avatar with glasses and a backpack, set against a bright, solid pastel blue background. The lighting is soft and studio-quality, emphasizing a modern, tech-focused educational vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTpzdhB523FQ3-fPsBr4yYqeIpfR6nLepYIC8XuDNHDX_8fv7chcTO1NeIMNBE25bZxECZDJdeQvaS6JZQNC9qQEuJC5f0bn3_nRzPhyqR1NMW3Ay8DMkcwYZmvDr1f_u1KE3vDSa-n5TH33YW-7BMlj1FAtrjLYql6L0zGGdvYdio-FOMH2Hp4QlC1N6u2FNIDI7pUKWcBeJeX4Zfxan4d6Dutfn6NKEde16lzxO5FZwiq9w5CwPs"/>
+<div>
+<p class="font-label-md text-label-md font-bold text-on-surface">Student Avatar</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Premium Learner</p>
+</div>
+</div>
+</nav>
+<!-- TopAppBar (Mobile) -->
+<header class="md:hidden sticky top-0 z-40 flex justify-between items-center w-full px-margin-mobile py-base bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant dark:border-outline">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-display-sm text-display-sm font-extrabold text-primary dark:text-primary-fixed-dim text-2xl">EduFuture</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors cursor-pointer">notifications</span>
+<span class="material-symbols-outlined text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors cursor-pointer">chat_bubble</span>
+<img alt="Student Profile" class="w-8 h-8 rounded-full object-cover border-2 border-primary-container" data-alt="A high-quality 3D render of a cheerful teenage student avatar with glasses and a backpack, set against a bright, solid pastel blue background. The lighting is soft and studio-quality, emphasizing a modern, tech-focused educational vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJAfnGMqPSfB8hCGR4623taEujdsy83fTGiOR1I_EWEMbnGWyR9Z-ih2JGkj4qnIGeXCdoJl6jJ3osB9v2HvE0afm3fMN3DQOqW1bPp3IDfr2GG0RSs3wx2XYH7O0usBBZ3EyRWMCmlXCb8UEX3i5iIi6K0HIAzUzo6GJBNH7od2OPqfcuLUac3auFtV4Qrm7awgDlyxW8INYiGZS0wemQE9dqRniD0vRg4qAHPXPxj6z-IxWBoKXV"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 md:ml-64 pb-24 md:pb-8 w-full max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8">
+<!-- Header & Search Section -->
+<section class="mb-stack-lg animate-fade-in-up">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-md">Temukan Kelas yang Cocok Untukmu</h1>
+<div class="relative w-full max-w-3xl focus-within:ring-2 focus-within:ring-primary/20 rounded-xl transition-all">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest border border-outline-variant rounded-xl font-body-md text-body-md text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary shadow-sm transition-all" placeholder="Cari materi, kelas, atau mata pelajaran..." type="text"/>
+<button class="absolute inset-y-2 right-2 px-6 bg-primary-container text-on-primary-container rounded-lg font-label-md text-label-md font-bold hover:bg-primary transition-colors">Cari</button>
+</div>
+</section>
+<!-- Filters Section -->
+<section class="mb-stack-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex overflow-x-auto pb-2 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0 md:pb-0 gap-2 hide-scrollbar">
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md transition-colors shadow-sm">Semua</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">SMP</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">SMA</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">SMK</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">Matematika</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">Bahasa Inggris</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">Sains</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-colors">Informatika</button>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">Urutkan:</span>
+<select class="bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-2 font-label-md text-label-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary cursor-pointer">
+<option>Terpopuler</option>
+<option>Terbaru</option>
+<option>Rating Tertinggi</option>
+</select>
+</div>
+</section>
+<!-- Course Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="group bg-surface-container-lowest rounded-2xl border border-outline-variant overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0px_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300 relative flex flex-col">
+<div class="absolute top-0 left-0 w-full h-1 bg-green-500 z-10"></div>
+<div class="relative h-40 w-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, engaging illustration for a high school math course. It features 3D rendered geometric shapes, a floating calculator, and a glowing grid pattern on a modern blue and white background, exuding a polished academic feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO9T4Ny6NH-vqgJ6l2Pkav-3XorWHVnI9GwU0DYJeInBXMbsuxWIHcHDqHH1LPGcYuiG6kU8BlGp_4Gne230IJeJrsI6Uq0mjWAvvlayq9nqlW72XoM7UXaGXLY66LDEQVa11sW8SHHpecdrSv6wwY8GjIEsF4fEqvCofONyP0MAVYG8DxibqWJCOCF3sWPMZAgXHQzdyQSSvF0ifPcCpFCs8g7zyYj-uXiHKtL0JeSXMj-fDeHd9K"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md font-label-sm text-label-sm text-green-600 font-bold shadow-sm">
+                        Free
+                    </div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-xs font-bold uppercase tracking-wider">Matematika SMA</span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.8</span>
+</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-3 line-clamp-2 group-hover:text-primary transition-colors">Aljabar Linear Lanjut: Matriks &amp; Vektor</h3>
+<div class="mt-auto">
+<div class="flex items-center gap-2 mb-3">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of a friendly Indonesian male teacher in his 30s, wearing a neat casual shirt, smiling warmly against a light grey studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN1YIpW-5Vp_y-_aYoatnIuza7IV1qvYIrpAZMGXXgKGtuJfQaS2LTp5NQ6N1E3_KzQXgWvr-jJyJMJOpV9qBiNNR4e7ldgiPgXrKUAjdOfS-2UhDoqaxqXby1c8vfNh6atjQaM26EPr6OcnEm-BdXr4KFGGyVX4-vs_YmV_d8a6ZDl6sCRmtD7RKy4tc-4zM4drCceSPB96j59OKgzwe8gaxge09HPZ-xv3zTKz44XAuYj18GVKbs"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Bpk. Budi Santoso</span>
+</div>
+<div class="w-full bg-slate-100 rounded-full h-2 mb-1">
+<div class="bg-green-500 h-2 rounded-full" style="width: 72%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-green-600 font-bold">72% Progress</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-lowest rounded-2xl border border-outline-variant overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0px_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300 relative flex flex-col">
+<div class="absolute top-0 left-0 w-full h-1 bg-purple-500 z-10"></div>
+<div class="relative h-40 w-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dynamic, high-fidelity 3D illustration for an English language course. It shows floating speech bubbles with various global flags, an open book, and abstract typography elements, set against a sleek purple and white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGfjczMn5sOS40q8k2D_dp7ZxjiEFKKKG1aMAkZtoZVwrhHgkZcveBmVdJdnfGzlP6C3_LlwuCgBBM25ByV8dFvmbA2fuX1DDHGxQRPUcnTPWTBLCkm2OpP4ZYsadowqpkZ2kyzRMYALyjQ9il-TZ_VczpHID4y_s1a5p_arhxDNR5prc6KE_JxF8gHITncSfy1lszWoS15qXnshoSZvyzOfEIuuhOUG6ToJPctty9CkX9tbwXryGn"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+                        Rp 150.000
+                    </div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-xs font-bold uppercase tracking-wider">Bahasa Inggris SMP</span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.9</span>
+</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-3 line-clamp-2 group-hover:text-primary transition-colors">Mastering Conversational English for Teens</h3>
+<div class="mt-auto">
+<div class="flex items-center gap-2">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of an energetic Indonesian female teacher in her 20s, wearing smart-casual attire and glasses, smiling confidently against a soft pastel background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADXB4U550taynxvEUFd33MG55CWkUlWWo9xaWjcZ9xEFGIC0al_0j-ty5wtF6EpdsOoG_Byo---8giQnQTnfdERlAeF3OAgfK3HaX8W0qyQRye5r8LmFTDj19q-BpiapW8RtTUgtX_433B0Qj69F_Xlpm8oc1BFOqms4eaL6hggwAoIYEYnf9Prm77JGnpNhp0Eq0pLJqCAIGoQ8DRQNMe9VIpgmMSq5AiVXFgP0m8-tLeD2kpnCP3"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Ibu Sarah Wijaya</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-lowest rounded-2xl border border-outline-variant overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0px_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300 relative flex flex-col">
+<div class="absolute top-0 left-0 w-full h-1 bg-blue-500 z-10"></div>
+<div class="relative h-40 w-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A futuristic 3D render for an Informatics course. It features glowing digital code snippets, a stylized glowing microchip, and abstract data streams on a dark navy background with bright blue cyan accents, representing modern technology education." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmO89YXGuZW-j-44Px6sNwMkc1F9mwBmpO3xd4YvLl8zflBsu07E9wPjQNZc1NDSJ7433V7E2ByFsp-aqaFXE78ioayT36_t2ghCYWALg294yNtpkOUGBbC_kaIj1g-qxHaBOK4oSRRnshOVvRhgT1lv8Re_u8J9s4KSnJV8rYzIgyFaHtGbzCmYVTMWGL0CT5k09r3ogLt1Wr2wz6pKB59hltr0srvcOIHB5X-3VVRgSkZvZJQ3xv"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md font-label-sm text-label-sm text-green-600 font-bold shadow-sm">
+                        Free
+                    </div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-xs font-bold uppercase tracking-wider">Informatika SMK</span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.7</span>
+</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-3 line-clamp-2 group-hover:text-primary transition-colors">Dasar-Dasar Pemrograman Web dengan HTML &amp; CSS</h3>
+<div class="mt-auto">
+<div class="flex items-center gap-2 mb-3">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of a young Indonesian male teacher in his late 20s, wearing a dark hoodie over a collared shirt, exuding a friendly tech-startup vibe, against a clean white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY61SrHtJVFcRTGVpQwCoLAMgCnpLkygNvmSc43sIhYkEoz6eCYtrR8NnNPGAFH_AR5gYSp3sJ0M1MsXcsw8Ju7Cfxe0ZEQCTidwTMR00D9nwMSMay7SMuU8ydYcaTN13stFTb1d3rv_MzkTGdUrsmMIpVsTVao5LOYcy8MIkfbwO2Si-O7OBsVwD70FQcwjQ2ScBTn8OHWYByzZhw17Ewj458OPXd5G5p6sf3HP1NG-T0122U4aRV"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Kak Reza Aditya</span>
+</div>
+<div class="w-full bg-slate-100 rounded-full h-2 mb-1">
+<div class="bg-green-500 h-2 rounded-full" style="width: 45%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-green-600 font-bold">45% Progress</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group bg-surface-container-lowest rounded-2xl border border-outline-variant overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0px_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300 relative flex flex-col">
+<div class="absolute top-0 left-0 w-full h-1 bg-amber-500 z-10"></div>
+<div class="relative h-40 w-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully rendered 3D illustration for a Science course. It displays a stylized DNA double helix, a glowing beaker, and abstract atomic structures floating in a bright, modern laboratory-inspired space with yellow and soft orange lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxadww47C7ZtxSB70sLuxnbNmxfPhdm3MTaPLSvkjLGtRvK44OCvaqUmZ7TNn72qSeqqCDETVB0MU3rAil46Uepli9R9bbGUT9Q8AQlCDOnuwcWDVwRPf_Wx9HkrOnl5NbsDVXQjPFmMYVRjYIqzul5gV_7O-HhLjN3wQGN5BplgOxs4SjwrHoNg1AZ48k4jQbEHeRYxn1whYHqltwHrPnlPsKYgyOfBFOqTvRr0v0NHAw5jPDpOSb"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+                        Rp 120.000
+                    </div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-xs font-bold uppercase tracking-wider">Sains SMP</span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.6</span>
+</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-3 line-clamp-2 group-hover:text-primary transition-colors">Eksplorasi Biologi: Memahami Ekosistem</h3>
+<div class="mt-auto">
+<div class="flex items-center gap-2">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of a middle-aged Indonesian female teacher wearing a neat hijab and a blazer, smiling warmly and knowledgeably against a soft beige studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMa0rMhoBaq87ivZhMDb17BgX8X4T2hlveaMMDg1o-af5mn77jHYOHLaBTpHHUtYnM58rJdsWH7SuGCVzJwzoaAkGqM_a7o1KEW3ctwO9z30FxzFS4l1Cv9mFEi5EcW9gHW8kgQiLzoa8lHc6pmd0y2Nk_haarJI4dIWY1bSbKaHR1KsQBh2_6B_Ka2O-USmvxpvIGLQEhOveGoxE8QtII0Wr__os5G7A2HMYpTuyCGhPswa7XCPKO"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Ibu Ningsih</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group bg-surface-container-lowest rounded-2xl border border-outline-variant overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0px_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300 relative flex flex-col">
+<div class="absolute top-0 left-0 w-full h-1 bg-green-500 z-10"></div>
+<div class="relative h-40 w-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, engaging illustration for a middle school math course. It features colorful 3D pie charts, bar graphs, and a stylized glowing ruler on a modern light blue background, designed to be approachable and fun." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1myKngOE07iX5Czj6SvmlTuqHS49yUyAqxZiUX4rTIvCKwD91zPCeeyBtlk1gldqnMuApJGH5unM53O87SBJo1ulKVvDO96ZZOc3xaBoGNDlDead9g-3WFG5TxfeNoy83n_GMc_0DnbBdtWPcZrF0slVrljmiT4O3vtLB9711Bx5ynTThmqt3uC18NcttpnkCaHmd5ru-J8bnU78eZQc965qpdznwhOEnJWHkDHfoZoGSnjkjiIWd"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md font-label-sm text-label-sm text-green-600 font-bold shadow-sm">
+                        Free
+                    </div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-xs font-bold uppercase tracking-wider">Matematika SMP</span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">4.5</span>
+</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-3 line-clamp-2 group-hover:text-primary transition-colors">Statistika Dasar dan Pengolahan Data</h3>
+<div class="mt-auto">
+<div class="flex items-center gap-2 mb-3">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of a friendly Indonesian male teacher in his 30s, wearing a neat casual shirt, smiling warmly against a light grey studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHcwlC51T4jE0eyp2Y3S5j2gKLGX0aA6VFkwyuwLty2Vuzm0IdSMofLQnPU0Dq7BzV66tubutWQ1piLFJiWwxlyscybhEsamZBMklTZc8UatiVOq6eKQlYQgeqFn9j0_9cGP7yDYPD634Hv7EPMOri-M3BeIvuJUCUusoonFalErc3onSrKewp0zngOh5G1YleuKp7By2_B2z8dlCGrRQws5K1oHmuY-2ZDM4Q2EWcC_N1V9E8vVit"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Bpk. Budi Santoso</span>
+</div>
+<div class="w-full bg-slate-100 rounded-full h-2 mb-1">
+<div class="bg-green-500 h-2 rounded-full" style="width: 15%"></div>
+</div>
+<span class="font-label-sm text-label-sm text-green-600 font-bold">15% Progress</span>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group bg-surface-container-lowest rounded-2xl border border-outline-variant overflow-hidden shadow-[0px_4px_20px_rgba(15,23,42,0.05)] hover:shadow-[0px_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300 relative flex flex-col">
+<div class="absolute top-0 left-0 w-full h-1 bg-purple-500 z-10"></div>
+<div class="relative h-40 w-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A high-fidelity 3D illustration for an advanced English literature course. It features an open classical book with glowing pages and floating letters, set against a dark, sophisticated library-inspired background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUMx7xYr4SmKj22mLe6_3re1PhcNFJnrjaJlqEQWfF2UmP1xgkZZ19O0-ckjF7JfOKO3dUpX8cZkP3f9msljP7YqVswI7cFDcPCp1byH0ov7OBtg_5GNLsf1HWTtrxlZM06QLrS8xvb6YDiMQHDZCtAWgwkqcobsjxZCNGvWBCUledvzsq6LrX1IVH2Qy87Ap1QWwgQAt-HTJLQBhw9goOZnT1GD9omL--_qJlZJErwbvcPIGm_pUi"/>
+<div class="absolute top-3 right-3 bg-white/90 backdrop-blur-sm px-2 py-1 rounded-md font-label-sm text-label-sm text-primary font-bold shadow-sm">
+                        Rp 200.000
+                    </div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-1 bg-surface-container text-on-surface-variant rounded text-xs font-bold uppercase tracking-wider">Bahasa Inggris SMA</span>
+<div class="flex items-center gap-1 text-amber-500">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface">5.0</span>
+</div>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface mb-3 line-clamp-2 group-hover:text-primary transition-colors">Advanced Essay Writing &amp; Literature Analysis</h3>
+<div class="mt-auto">
+<div class="flex items-center gap-2">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A professional headshot of an energetic Indonesian female teacher in her 20s, wearing smart-casual attire and glasses, smiling confidently against a soft pastel background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ-PjHwX6nP6CveuUQ6v1T5CkdKYGW4_i1qgNwc9nvB3XXi1l-bsTPPr9zkDvOX6ZrQT-D9pbwnNkpTl4sZqI6YJlVONT6Ycakl8ihg4yQiNvvtRiZIIxz88kOsg2S9To_SRymFF4Rqwmo9FEV_9as7CbSq6AH4wPuKDbtdMUsWJd-36Fn0cwWDGvIXkaxDGvxeCN15VL6ZcqsBmNReqnTiDGoeNYcIaDOmHFFSzTEba_IsdC5w_n_"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Ibu Sarah Wijaya</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md docked full-width bottom-0 rounded-t-xl border-t border-outline-variant dark:border-outline shadow-sm">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 scale-95 active:scale-90 transition-transform py-1 px-3 rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 scale-95 active:scale-90 transition-transform py-1 px-3 rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">school</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Classes</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1 scale-95 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-sm text-label-sm-mobile mt-1 font-bold">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 scale-95 active:scale-90 transition-transform py-1 px-3 rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">trending_up</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Progress</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-variant/50 scale-95 active:scale-90 transition-transform py-1 px-3 rounded-xl" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">Profile</span>
+</a>
+</nav>
+<style>
+        /* Hide scrollbar for filter chips on mobile */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.5s ease-out forwards;
+        }
+    </style>
+</body></html>
